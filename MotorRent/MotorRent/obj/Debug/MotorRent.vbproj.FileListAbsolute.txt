@@ -1,0 +1,13 @@
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\bin\Debug\MotorRent.exe.config
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\bin\Debug\MotorRent.exe
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\bin\Debug\MotorRent.pdb
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\bin\Debug\MotorRent.xml
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.vbproj.AssemblyReference.cache
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.Form1.resources
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.Resources.resources
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.vbproj.GenerateResource.cache
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.vbproj.CoreCompileInputs.cache
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.exe
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.xml
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.pdb
+C:\Users\Richnell\source\repos\MotorRent\MotorRent\obj\Debug\MotorRent.Form2.resources
